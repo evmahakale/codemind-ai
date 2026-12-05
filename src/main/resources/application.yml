@@ -1,0 +1,12 @@
+server:
+  address: ${SERVER_ADDRESS:127.0.0.1}
+  port: 8080
+spring:
+  application:
+    name: codemind-ai
+  jackson:
+    default-property-inclusion: non_null
+codemind:
+  ollama:
+    url: ${OLLAMA_URL:http://localhost:11434}
+    model: ${OLLAMA_MODEL:qwen2.5-coder:7b}
